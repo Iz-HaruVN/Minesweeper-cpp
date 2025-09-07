@@ -295,6 +295,7 @@ void print() {
 
 void gameover() {
     system("cls");
+	Sleep(3000);
     for (int j = 0; j < y; j++) {
         for (int i = 0; i < x; i++) {
             int bg = 0;
@@ -454,4 +455,5 @@ int main(){
             exit(0);
         }
     }
+
 }
